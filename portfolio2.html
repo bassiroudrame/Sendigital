@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - El Hadji Bassirou Drame</title>
+  <!-- Bootstrap -->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  </head>
+  
+  <style>
+    /* Navbar */
+    .navbar {
+      background-color: #fff;
+      padding: 15px;
+    }
+    .navbar-nav .nav-link {
+      font-weight: 500;
+      color: #000;
+    }
+    .navbar-nav .nav-link.active {
+      color: red !important;
+    }
+    .btn-login {
+      background-color: red;
+      color: #fff;
+      border-radius: 20px;
+      padding: 6px 18px;
+      font-weight: 500;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      background: linear-gradient(rgba(0,0,50,0.8), rgba(0,0,50,0.8)), 
+                  url('https://picsum.photos/1600/900?tech') no-repeat center center/cover;
+      height: 100vh;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: left;
+      padding: 0 10%;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 5%;
+      height: 100%;
+      background: rgba(255,0,0,0.6);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 600px;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+    }
+
+    .hero h2 {
+      font-size: 1.8rem;
+      color: red;
+      margin-bottom: 20px;
+    }
+
+    .btn-hero {
+      background: #fff;
+      color: red;
+      font-weight: 600;
+      border-radius: 25px;
+      padding: 12px 25px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+    .btn-hero:hover {
+      background: red;
+      color: #fff;
+    }
+
+    /* Image style */
+    .hero img {
+      border-radius: 10px;
+      max-height: 450px;
+    }
+  </style>
+
+  <!-- Navbar -->
+   <section>
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="#"> 
+        <img src="logo.png" alt="Logo" width="40"> 
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav me-3">
+          <li class="nav-item"><a class="nav-link active" href="#Accueil">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#Présentation">Présentation</a></li>
+          <li class="nav-item"><a class="nav-link" href="#rojets">Projets</a></li>
+          <li class="nav-item"><a class="nav-link" href="#Services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#Contact">Contact</a></li>
+        </ul>
+      <a href="cv-elhadji-bassirou-drame.pdf" class="btn btn-login" download>Télécharger mon CV</a>
+      
+       <!-- Lien Font Awesome dans le <head> -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- Icônes réseaux sociaux -->
+<div class="social-icons text-center my-4">
+  <a href="https://www.facebook.com/tonprofil" target="_blank" class="social-link facebook">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+  <a href="https://www.linkedin.com/in/tonprofil" target="_blank" class="social-link linkedin">
+    <i class="fab fa-linkedin-in"></i>
+  </a>
+</div>
+
+
+      </div>
+    </div>
+  </nav>
+  </section>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="row w-100 align-items-center">
+      <div class="col-md-6 hero-content">
+        <h1>EL HADJI BASSIRROU DRAME</h1>
+        <h2>Référent Digital</h2>
+        <a href="#projets" class="btn-hero">Voir mes projets</a>
+      </div>
+      <div class="col-md-6 text-center">
+        <img src="bachir.png" alt="El Hadji Bassirrou Drame">
+      </div>
+    </div>
+  </section>
+  <section id="Présentation" class="about">
+    <div class="container">
+      <h2>À propos de moi</h2>
+      <p><strong>Je suis Elhadji Bassirou Drame, Référent Digital</strong></p>
+      <p>J’accompagne les entreprises, agences et organisations dans la création de solutions visuelles et digitales qui allient créativité, stratégie et impact durable. Mon expertise couvre le graphisme et l’identité visuelle, la communication digitale et le développement web, avec une maîtrise des outils Adobe, WordPress et des technologies innovantes comme l’IA générative.</p>
+      <p>Mon ambition est de donner vie aux idées, valoriser les marques et créer des contenus qui inspirent et engagent. Vous cherchez à booster votre image ou renforcer votre présence digitale ? Discutons de vos projets et construisons ensemble des solutions impactantes.</p>
+      <p>Au fil des expériences, j’ai accompagné des entreprises, agences et organisations dans leurs projets de communication, en alliant créativité, stratégie et impact. Chaque étape de mon parcours m’a permis de renforcer une vision claire : créer des solutions qui inspirent, valorisent et transforment.</p>
+    </div>
+ </section>
+ 
+ 
+      <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #4e89ff;
+      color: rgb(255, 255, 255);
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    h2 {
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #2a4c7f;
+      padding-bottom: 10px;
+      font-size: 22px;
+    }
+
+    .intro {
+      margin-bottom: 40px;
+      font-size: 15px;
+      color: #170101;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+    }
+
+    .experience {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 15px;
+      border-radius: 8px;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    .experience:hover {
+      background: rgba(255, 255, 255, 0.1);
+      transform: translateY(-5px);
+    }
+
+    .experience h3 {
+      color: #ff4757;
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+
+    .skills {
+      margin-top: 50px;
+    }
+
+    .skill {
+      margin-bottom: 25px;
+    }
+
+    .skill-name {
+      font-weight: bold;
+      margin-bottom: 6px;
+      font-size: 14px;
+    }
+
+    .progress {
+      background: #333;
+      border-radius: 20px;
+      overflow: hidden;
+      height: 12px;
+    }
+
+    .progress-bar {
+      height: 100%;
+      background: #ff4757;
+      text-align: right;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      body {
+        font-size: 14px;
+      }
+
+      h2 {
+        font-size: 18px;
+      }
+
+      .container {
+        padding: 20px 15px;
+      }
+    }
+  </style>
+  <section>  <div class="container">
+    <h2>Mon Parcours</h2>
+    <p class="intro">
+      Mon cheminement professionnel est guidé par une passion commune : l’image, la communication et l’innovation digitale. 
+      Journaliste de formation, j’ai rapidement élargi mes compétences vers le graphisme, le design visuel et la communication digitale, 
+      avant d’intégrer le développement web et les nouvelles technologies comme l’IA générative.
+    </p>
+
+    <div class="grid">
+      <div class="experience">
+        <h3>2023 – Avr. 2024 | Rédaction de contenus web optimisés SEO</h3>
+        <p>Rédaction d’articles et pages web optimisés SEO pour améliorer la visibilité et le trafic en ligne.</p>
+      </div>
+
+      <div class="experience">
+        <h3>Mars – Août 2023 | Volontaire Nations Unies</h3>
+        <p>Conception de supports visuels et accompagnement communication pour le projet PBF.</p>
+      </div>
+
+      <div class="experience">
+        <h3>Juil. 2022 – Fév. 2023 | CMIde Mouvement AM-FIT</h3>
+        <p>Développement de la stratégie digitale, création de contenus et animation de communauté.</p>
+      </div>
+
+      <div class="experience">
+        <h3>Fév. 2022 – Juin 2022 | Monteur Vidéo & Miniatures – Freelance</h3>
+        <p>Montage vidéo et création de miniatures pour contenus digitaux et campagnes visuelles.</p>
+      </div>
+
+      <div class="experience">
+        <h3>Nov. 2021 – Janv. 2022 | Graphiste MS Groupe</h3>
+        <p>Création d’affiches, flyers et supports visuels pour communication politique et digitale.</p>
+      </div>
+
+      <div class="experience">
+        <h3>Sept. 2020 – Oct. 2021 | Taxateur & Responsable SI – Tex Courrier Logistics</h3>
+        <p>Suivi des stocks, gestion du parc véhicules et reporting logistique digitalisé.</p>
+      </div>
+
+      <div class="experience">
+        <h3>Mars – Août 2020 | Infographiste – Tex Courrier Logistics</h3>
+        <p>Conception graphique de brochures, plaquettes et supports commerciaux.</p>
+      </div>
+
+      <div class="experience">
+        <h3>Fév. 2017 – Juil. 2019 | Informaticien – Creatic</h3>
+        <p>TIC & Système éducatif. Formation des apprenants aux outils numériques et maintenance informatique.</p>
+      </div>
+    </div>
+
+    <div class="skills">
+      <h2>Compétences</h2>
+
+      <div class="skill">
+        <div class="skill-name">Digital Strategy - 68%</div>
+        <div class="progress"><div class="progress-bar" style="width:68%"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-name">Développement Web - 58%</div>
+        <div class="progress"><div class="progress-bar" style="width:58%"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-name">Graphisme Design - 70%</div>
+        <div class="progress"><div class="progress-bar" style="width:70%"></div></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-name">Marketing et Communication - 60%</div>
+        <div class="progress"><div class="progress-bar" style="width:60%"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+  <!-- Bootstrap JS -->
+ 
+  <style>
+   
+
+    .services-section {
+      background: #0d1c39;
+      color: rgb(255, 255, 255);
+      padding: 60px 20px;
+    }
+
+    .services-section h2 {
+      text-transform: uppercase;
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .services-section p {
+      max-width: 700px;
+      font-size: 15px;
+      margin-bottom: 40px;
+      color: #050e52;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+    }
+
+    .service-card {
+      background: rgb(255, 255, 255);
+      color: black;
+      border-radius: 50px;
+      padding: 20px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .service-text {
+      max-width: 85%;
+    }
+
+    .service-text h3 {
+      font-size: 16px;
+      margin-bottom: 6px;
+      color: #0d1c39;
+    }
+
+    .service-text p {
+      font-size: 14px;
+      color: #444;
+      margin: 0;
+    }
+
+    .service-icon {
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      background: #ff4757;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <section class="services-section">
+    <h2>Nos Offres de Services</h2>
+    <p>
+      Nous accompagnons entreprises, entrepreneurs et organisations dans leur développement digital et stratégique. 
+      Booster votre visibilité, affirmer votre crédibilité et marquer les esprits.
+    </p>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-text">
+          <h3>Stratégie digitale</h3>
+          <p>Élaboration de plans d’action pour booster la visibilité et l’engagement en ligne.</p>
+        </div>
+        <div class="service-icon">↗</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-text">
+          <h3>Communication & réseaux sociaux</h3>
+          <p>Animation de communautés, création de contenus engageants, campagnes ciblées.</p>
+        </div>
+        <div class="service-icon">↗</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-text">
+          <h3>Développement & gestion web</h3>
+          <p>Création et optimisation de sites WordPress & CMS, responsive et SEO friendly.</p>
+        </div>
+        <div class="service-icon">↗</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-text">
+          <h3>Analyse & reporting</h3>
+          <p>Suivi de performances (SEO, campagnes, social media) et recommandations stratégiques.</p>
+        </div>
+        <div class="service-icon">↗</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-text">
+          <h3>Création de contenu digital</h3>
+          <p>Rédaction web, storytelling, copywriting, production visuelle et audiovisuelle.</p>
+        </div>
+        <div class="service-icon">↗</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-text">
+          <h3>Formation & accompagnement</h3>
+          <p>Transfert de compétences et sensibilisation des équipes aux outils digitaux.</p>
+        </div>
+        <div class="service-icon">↗</div>
+      </div>
+    </div>
+  </section>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111;
+    }
+
+    .projects-section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .projects-section h2 {
+      font-size: 22px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .projects-section p {
+      max-width: 900px;
+      font-size: 15px;
+      color: #444;
+      margin-bottom: 40px;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+    }
+
+    .project-card {
+      display: flex;
+      background: #f7f7f7;
+      border-radius: 6px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    .project-text {
+      padding: 20px;
+      flex: 1;
+    }
+
+    .project-text h3 {
+      font-size: 16px;
+      margin-bottom: 8px;
+      color: #111;
+    }
+
+    .project-text p {
+      font-size: 14px;
+      margin-bottom: 10px;
+      color: #555;
+    }
+
+    .project-text a {
+      color: red;
+      font-weight: bold;
+      font-size: 14px;
+      text-decoration: none;
+    }
+
+    .project-text a:hover {
+      text-decoration: underline;
+    }
+
+    .project-img {
+      flex: 1;
+    }
+
+    .project-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .project-card {
+        flex-direction: column;
+      }
+
+      .project-img {
+        order: -1;
+      }
+    }
+  </style>
+
+  <section class="projects-section">
+    <h2>Des projets qui marquent des esprits</h2>
+    <p>
+      Découvrez une sélection de projets accompagnés par ViziBoo Group, de la création d’identité visuelle à la conception de sites web, en passant par la stratégie digitale. 
+      Chaque projet illustre notre savoir-faire et notre engagement à offrir des solutions impactantes et durables.
+    </p>
+
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-text">
+          <h3>Gestion des réseaux sociaux</h3>
+          <p>Nous aidons les entreprises à se démarquer grâce à des solutions web et marketing adaptées à leurs besoins.</p>
+          <a href="#">Voir nos services</a>
+        </div>
+        <div class="project-img">
+          <img src="2.jpg" alt="Gestion des réseaux sociaux">
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-text">
+          <h3>Stratégie Marketing</h3>
+          <p>Nous aidons les PME et entrepreneurs à générer plus de clients et de visibilité grâce à des campagnes efficaces et mesurables.</p>
+          <a href="#">Voir nos services</a>
+        </div>
+        <div class="project-img">
+          <img src="5.jpeg" alt="Stratégie marketing">
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-text">
+          <h3>Web design UX UI</h3>
+          <p>Nous aidons les entreprises à se démarquer grâce à des solutions web et marketing adaptées à leurs besoins.</p>
+          <a href="#">Voir nos services</a>
+        </div>
+        <div class="project-img">
+          <img src="5.jpeg" alt="Web design UX UI">
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-text">
+          <h3>Gestion des réseaux sociaux</h3>
+          <p>Nous concevons des sites professionnels, adaptés à vos besoins, rapides et optimisés pour attirer vos clients.</p>
+          <a href="#">Voir nos services</a>
+        </div>
+        <div class="project-img">
+          <img src="5.jpeg" alt="Sites professionnels">
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="Nos Offres de Services"></section>>
+     <style>
+     .contact-section {
+      padding: 60px 20px; background: #0d1c39; color: #fff;
+    }
+    .contact-section h2 { text-transform: uppercase; margin-bottom: 20px; }
+    .form-control { border-radius: 6px; margin-bottom: 15px; }
+    .btn-submit {
+      background: red; border: none; border-radius: 20px;
+      color: #fff; font-weight: 600; padding: 10px 20px;
+    }
+    .btn-submit:hover { background: darkred; }
+  </style>
+    <section id="contact" class="contact-section">
+  <div class="container">
+    <h2>Contactez-moi</h2>
+    <form>
+      <div class="row">
+        <div class="col-md-6"><input type="text" class="form-control" placeholder="Votre nom"></div>
+        <div class="col-md-6"><input type="email" class="form-control" placeholder="Votre email"></div>
+      </div>
+      <input type="text" class="form-control" placeholder="Sujet">
+      <textarea class="form-control" rows="5" placeholder="Votre message"></textarea>
+      <button type="submit" class="btn-submit">Envoyer</button>
+    </form>
+  </div>
+</section></section>
+ <section> <!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Footer Sendigital</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    footer {
+      background-color: #163567; /* Bleu foncé */
+      color: white;
+      padding: 40px 60px;
+    }
+
+    .footer-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    /* Colonne logo */
+    .footer-logo2 img {
+      width: 50%;
+      pad
+    }
+
+    /* Colonne liens rapides */
+    .footer-links h3 {
+      margin-bottom: 15px;
+      font-size: 18px;
+    }
+
+    .footer-links ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-links ul li {
+      display: inline-block;
+      margin-right: 20px;
+    }
+
+    .footer-links ul li a {
+      text-decoration: none;
+      color: #d9e2f1;
+      font-size: 15px;
+      transition: color 0.3s;
+    }
+
+    .footer-links ul li a:hover {
+      color: #ffffff;
+    }
+
+    /* Formulaire newsletter */
+    .newsletter {
+      margin-top: 20px;
+    }
+
+    .newsletter input[type="email"] {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      outline: none;
+      width: 250px;
+      font-size: 14px;
+    }
+
+    .newsletter button {
+      padding: 10px 20px;
+      margin-left: 10px;
+      background-color: #e30613; /* Rouge */
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .newsletter button:hover {
+      background-color: #b7050f;
+    }
+
+    /* Colonne contact */
+    .footer-contact h3 {
+      margin-bottom: 15px;
+      font-size: 18px;
+    }
+
+    .footer-contact p {
+      margin: 8px 0;
+      font-size: 15px;
+      color: #d9e2f1;
+    }
+
+.social-icons a {
+      display: inline-block;
+      margin-right: 10px;
+      text-decoration: none;
+      color: white;
+      font-size: 20px;
+      width: auto;
+      transition: transform 0.3s, color 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #e30613; /* Rouge au hover */
+      transform: scale(1.2);
+    }
+    /* Responsive */
+    @media(max-width: 768px) {
+      .footer-container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .newsletter input[type="email"] {
+        width: 100%;
+        margin-bottom: 10px;
+      }
+
+      .newsletter button {
+        width: 100%;
+        margin-left: 0;
+      }
+    }
+  </style>
+
+  
+  <footer>
+    <div class="footer-container">
+      
+      <!-- Logo -->
+      <div class="footer-logo">
+        <img src="logo2.png" alt="Sendigital Logo">
+      </div>
+  
+      <!-- Liens rapides -->
+      <div class="footer-links">
+        <h3>Lien rapide</h3>
+        <ul>
+          <li><a href="#">Accueil</a></li>
+          <li><a href="#">Présentation</a></li>
+          <li><a href="#">Projets</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+
+        <div class="newsletter">
+          <label for="email">Email address</label><br>
+          <input type="email" id="email" placeholder="Votre email">
+          <button type="submit">s’abonner</button>
+        </div>
+      </div>
+      
+      <!-- Adresse -->
+      <div class="footer-contact">
+        <h3>Adresses</h3>
+        <p>Dakar, Sénégal</p>
+        <p>elhadjibassirou@gmail.com</p>
+        <p>+221 77 263 72 74</p>
+      </div>
+    </div>
+  </footer>
+
+
+</section>
+<section></section>
+</body>
+</html>
